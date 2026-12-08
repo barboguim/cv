@@ -200,7 +200,7 @@ code { font-family:Consolas,monospace; font-size:.92em; background:var(--soft); 
       <h4 class="fig">Como um processo percorre o sistema</h4>
       <ol class="flow">
         <li><span class="n">1</span><div><b>Entrada única</b><span class="in">Portal ArcGIS</span><span class="in">SEI</span><br>
-          Todo processo é registrado no Portal; os que chegam pelo SEI aparecem pré-classificados, aguardando registro.</div></li>
+          Todo processo é registrado numa camada de dados do Portal. Uma extensão varre as caixas do SEI em busca de processos novos; os casos conflitantes são cadastrados pela equipe administrativa por um formulário no Portal.</div></li>
         <li><span class="n">2</span><div><b>Distribuição por regras</b><span class="m">prévia → revisão → aprovação</span><br>
           O algoritmo propõe quem recebe cada processo (regra abaixo). A coordenação revisa a prévia antes de qualquer gravação, e cada aplicação pode ser revertida.</div></li>
         <li><span class="n">3</span><div><b>Fila de cada analista</b>
@@ -210,7 +210,7 @@ code { font-family:Consolas,monospace; font-size:.92em; background:var(--soft); 
         <li><span class="n">5</span><div><b>Painéis de gestão</b>
           Carga atual, envelhecimento da fila, processos parados com o mesmo analista, tempos medidos por mediana e percentil 90, para que um caso extremo não distorça o retrato; relatório gerencial pronto para PDF.</div></li>
         <li><span class="n">6</span><div><b>Conhecimento</b><span class="in">espelho do servidor de arquivos</span><br>
-          O servidor de arquivos é espelhado como catálogo pesquisável, e cada acesso fica ligado ao processo em que foi feito: base para recomendar reorganização das pastas, sempre só como sugestão. Dúvidas e incongruências de análise viram tickets; os resolvidos viram lições que o Assistente usa para responder com casos anteriores.</div></li>
+          O servidor de arquivos é espelhado como catálogo pesquisável, e cada acesso fica ligado ao processo em que foi feito: base para recomendar reorganização das pastas, sempre só como sugestão. Dúvidas e incongruências de análise viram tickets; os resolvidos alimentam uma memória de conhecimento técnico, em desenvolvimento, que servirá de base a um assistente capaz de responder com casos anteriores.</div></li>
       </ol>
 
       <h4 class="fig">Regra de distribuição</h4>
